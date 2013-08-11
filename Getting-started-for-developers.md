@@ -8,9 +8,7 @@ For Windows 7 / Windows Server 2008, install the [Windows Management Framework 3
 
 + **Microsoft Visual Studio 2012** [download](http://www.microsoft.com/en-us/download/details.aspx?id=30678) 
  
-+ **Microsoft Visual Studio 2012 SDK** [download](http://www.microsoft.com/en-us/download/details.aspx?id=30668)   
-This should only be required for building the package, but as of the 0.1 prerelease, that seems to be only way to 
-install it.  See [Getting Started with the Visual Studio SDK](http://msdn.microsoft.com/en-US/library/bb166030.aspx).
++ **Microsoft Visual Studio 2012 SDK** [download](http://www.microsoft.com/en-us/download/details.aspx?id=30668)   See [Getting Started with the Visual Studio SDK](http://msdn.microsoft.com/en-US/library/bb166030.aspx).
 
 ### Recommended
 
