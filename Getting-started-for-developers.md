@@ -16,6 +16,13 @@ For Windows 7 / Windows Server 2008, install the [Windows Management Framework 3
 
 + [Git Source Control Provider](http://visualstudiogallery.msdn.microsoft.com/63a7e40d-4d71-4fbb-a23b-d262124b8f4c)
 
+### Included
+PowerShell Tools for Visual Studio has dependencies on the following third party packages, but you don't need to do anything to use them because they are checked into source control, but if you're planning on contributing to this project, you should probably understand them:
+
++ [log4net](http://logging.apache.org/log4net/) logging abstraction layer.   Currently its a checked in binary.  Should we switch to a NuGet package?
+
++ [Moq](http://code.google.com/p/moq) mocking library.   This is used in the test project only.   Looks like this one has already been included using the NuGet manager.
+
 ## Developer setup
 
 Installation of the Visual Studio SDK may leave one important DLL unregistered.   To can resolve this choose open the NuGet package manager console (Tools | Library Package Manager | Package Manager Console) and paste in the following commands, and press the ENTER key.
