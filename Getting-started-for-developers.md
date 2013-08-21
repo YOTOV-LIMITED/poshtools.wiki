@@ -18,18 +18,17 @@ For Windows 7 / Windows Server 2008, install the [Windows Management Framework 3
 
 ## Developer setup
 
-Development of Visual Studio extensions usually works best if you launch Visual Studio as an with administrator 
-privilidges.   It may be possible to use the /RANU options to avoid this, but so far I've not tried it.  Once open, 
-use File / Open / Project/Solution... to open PowerShellTools.sln solution you downloaded from github.
-
 Installation of the Visual Studio SDK may leave one important DLL unregistered.   To can resolve this choose open the NuGet package manager console (Tools | Library Package Manager | Package Manager Console) and paste in the following commands, and press the ENTER key.
 
     $regasm = join-path $env:SystemRoot Microsoft.NET\Framework64\v4.0.30319\RegAsm.exe
     $interopA = join-path $env:VSSDK110Install VisualStudioIntegration\Common\Assemblies\v2.0\Microsoft.VisualStudio.Debugger.InteropA.dll
     &$regasm /TLB $interopA
 
+This should only be needed once on a machine.
 
 ## Running the Tests
+
+Two tests in project PowerShellTools.Tests currently fail.   Known issue.
 
 ## Debugging the package
 See http://stackoverflow.com/questions/9281662/how-to-debug-visual-studio-extensions
