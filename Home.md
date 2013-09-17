@@ -4,4 +4,4 @@ Welcome to the poshtools wiki!
 
 [[Debugging PowerShell Tools for Visual Studio]]
 
-[[Debugging PowerShell Scripts Executing the Debugger]]
+[[Debugging PowerShell Scripts]]
