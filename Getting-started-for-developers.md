@@ -40,4 +40,8 @@ Tests use the built-in MSTest framework.
 ## Debugging the package
 See http://stackoverflow.com/questions/9281662/how-to-debug-visual-studio-extensions
 
+## Debugging the PowerShell Unit Test Adapter
+
+Following the above instructions will not allow you to debug the unit test adapter included with PowerShell Tools for Visual Studio. Instead, you will need to attach to the process "vstest.discoveryengine.(x86|x64).exe" and "vstest.executionengine.(x86|x64).exe".
+
 ## Troubleshooting Initial Problems
