@@ -35,7 +35,7 @@ This should only be needed once on a machine.
 
 ## Running the Tests
 
-Two tests in project PowerShellTools.Tests currently fail.   Known issue.
+Tests use the built-in MSTest framework. 
 
 ## Debugging the package
 See http://stackoverflow.com/questions/9281662/how-to-debug-visual-studio-extensions
