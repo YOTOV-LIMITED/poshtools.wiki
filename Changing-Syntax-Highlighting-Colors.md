@@ -5,3 +5,5 @@ Syntax highlighting is configured just like any other language in Visual Studio.
 3. Click Fonts and Colors
 4. Modify the Display Items under the Text Editor that start with PowerShell
 
+![](http://i.imgur.com/sWJWfyE.png)
+
