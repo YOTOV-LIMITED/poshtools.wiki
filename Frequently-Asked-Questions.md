@@ -11,3 +11,7 @@ Navigate to View->Other Windows->PowerShell Debug Interactive.
 ### You are unable to install on Visual Studio Express Edition
 
 Expression Edition only supports a very limited set of extensions. You can download [Visual Studio 2013 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). It's completely free and supports this extension. 
+
+### I cannot hit breakpoints while running Pester tests through the Test Explorer
+
+Debugging through the test explorer is currently not supported. 
