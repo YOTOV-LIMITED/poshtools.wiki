@@ -1,5 +1,21 @@
 ## Executing the Debugger
 
-There are two ways to execute the debugger. The first is to create a PowerShell Script Project. This can be done using the New Project wizard, selecting PowerShell and then selecting the PowerShell Script Project. Script projects can contain PS1 or PSM1 files. Pressing F5 or clicking the debug button within any of the files within the project will invoke the debugger. 
+### Run a from a PowerShell Project
 
-The second way to invoke the debugger is to right click in any PS1 or PSM1 file and click the Execute as Script menu item. 
+With PowerShell Tools for Visual Studio, a couple new project templates are included. When working with a script that is part of a PowerShell project, you can execute the current script by simply starting debugging like you would with any other language inside Visual Studio. Pressing F5 or the Start Debugging button will allow you to execute and debug your script. 
+
+To create a PowerShell Project, just navigate to File->New->Project and select one of the PowerShell project types. 
+
+![](http://i.imgur.com/qs18jrM.png)
+
+### Run a script that's part of another type of project
+
+Scripts can also be run from any type of project using the context menu items or shortcut commands. Right clicking in a PowerShell script will show the option to run the script or the select. 
+
+![](http://i.imgur.com/Mq37jKU.png)
+
+You can also run a script from the solution explorer. Just right click on the script and select Execute as Script.
+
+![](http://i.imgur.com/kZohr6K.png)
+
+
