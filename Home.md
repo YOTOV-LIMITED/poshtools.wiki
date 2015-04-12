@@ -27,6 +27,8 @@ The PowerShell project types offer default templates for developing different ty
 * Select the PowerShell language 
 * Create a new project 
 
+![](http://i.imgur.com/q1Y5iKI.png)
+
 **Project Types**
 
 * Script Project - Contains a PS1 file. 
