@@ -11,6 +11,12 @@ Visual Studio 2013 or 2015 (any edition; including [Community](https://www.visua
 
 * Restart any running version of Visual Studio and PowerShell Tools should now be available. 
 
+### Install via the Extension Manager
+
+* Inside Visual Studio, click Tools->Extension Manager
+* Search for PowerShell Tools for Visual Studio
+* Click Install and restart Visual Studio after installer. PowerShell Tools should now be available. 
+
 ### Creating a PowerShell Project
 
 The PowerShell project types offer default templates for developing different types of PowerShell solutions. Currently, the project types only differ in the type of item templates that include. 
