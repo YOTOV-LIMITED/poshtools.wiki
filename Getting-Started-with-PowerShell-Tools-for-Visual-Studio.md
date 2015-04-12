@@ -4,9 +4,24 @@ Visual Studio 2013 or 2015 (any edition; including [Community](https://www.visua
 
 ### Install via Gallery
 
-1. Download the VSIX from the [Gallery](https://visualstudiogallery.msdn.microsoft.com/c9eb3ba8-0c59-4944-9a62-6eee37294597). 
-2. Open the VSIX file. This action requires administrative privileges. You should be prompted with the following dialog. Click the Install button to install to all applicable versions of Visual Studio. 
+* Download the VSIX from the [Gallery](https://visualstudiogallery.msdn.microsoft.com/c9eb3ba8-0c59-4944-9a62-6eee37294597). 
+* Open the VSIX file. This action requires administrative privileges. You should be prompted with the following dialog. Click the Install button to install to all applicable versions of Visual Studio. 
 
 ![](http://i.imgur.com/FDPzgB2.png)
 
-3. Restart any running version of Visual Studio and PowerShell Tools should now be available. 
+* Restart any running version of Visual Studio and PowerShell Tools should now be available. 
+
+### Creating a PowerShell Project
+
+The PowerShell project types offer default templates for developing different types of PowerShell solutions. Currently, the project types only differ in the type of item templates that include. 
+
+**Want to see something particular from the project system? Open an [Issue](https://github.com/adamdriscoll/poshtools/issues) about it.**
+
+* Click File->New->Project 
+* Select the PowerShell language 
+* Create a new project 
+
+**Project Types**
+
+* Script Project - Contains a PS1 file. 
+* Module Project - Contains a PSM1, PSD1 and Tests.PS1 file offering the skeleton for a module. 
