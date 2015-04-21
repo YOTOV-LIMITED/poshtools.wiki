@@ -18,4 +18,4 @@ Debugging through the test explorer is currently not supported.
 
 ### Why can't I run Workflows, DSC or load the SharePoint snapin? 
 
-All of these items require x64 bit support and the PowerShell host is currently running in Visual Studio, which is x86. This support is nearly here and if you are brave, check out a dev build: [aka.ms/Get-PoshTools](aka.ms/Get-PoshTools).
+All of these items require x64 bit support and the PowerShell host is currently running in Visual Studio, which is x86. This support is nearly here and if you are brave, check out a dev build: [aka.ms/Get-PoshTools](http://aka.ms/Get-PoshTools).
