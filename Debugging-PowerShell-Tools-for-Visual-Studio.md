@@ -2,10 +2,6 @@ If you happen to encounter an issue with PowerShell Tools for Visual Studio, it 
 
 ![alt text](http://i.imgur.com/BzIVusM.png "Options")
 
-Click on the PowerShell Tools section and check the Enable Diagnostic Logging check box. You will have to restart Visual Studio before the logging takes affect. Logging will appear in the output pane within the PowerShell Tools Debug section.
+Click on the PowerShell Tools section and check the Enable Diagnostic Logging check box. 
 
-![alt text](http://i.imgur.com/NIZ742y.png "Output")
-
-Unreleased Version: 
-
-Logging will now output to %AppData%\PowerShell Tools for Visual Studio\log.txt 
+Logging will output to %AppData%\PowerShell Tools for Visual Studio\log.txt 
