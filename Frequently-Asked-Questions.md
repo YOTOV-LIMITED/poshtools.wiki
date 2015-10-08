@@ -15,3 +15,9 @@ Expression Edition only supports a very limited set of extensions. You can downl
 ### Why can't I hit breakpoints while running Pester tests through the Test Explorer?
 
 Debugging through the test explorer is currently not supported. 
+
+### Why do I have two version of PoshTools installed in Visual Studio 2015? 
+
+Around the time VS2015 was released we changed the VSIX ID which caused this issue. It's been fixed in more recent versions. 
+
+You will need to uninstall your previous version of PoshTools to install this version. To remove the "Get PowerShell Tools for Visual Studio" item inside VS2015, run the following command: "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\VSIXInstaller.exe" /admin /uninstall:58dce676-42b0-4dd6-9ee4-afbc8e582b8a
