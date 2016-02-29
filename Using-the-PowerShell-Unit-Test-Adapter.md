@@ -1,4 +1,13 @@
-## Getting Started
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-74475010-1', 'auto');
+  ga('send', 'pageview');
+
+</script>## Getting Started
 
 The PowerShell Tools for Visual Studio integrates a unit test adapter that can discover and execute [Pester](https://github.com/pester/Pester) tests. To write tests you will need to create a PS1 file that ends in the extension "Tests.PS1". The test adapter will only look in files with this extension. From there, you can author Pester tests as you normally would. The Test Explorer window will display the tests it finds and you can execute them by clicking Run All or Run. 
 
